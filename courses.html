@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lectures | D-View</title>
+    <meta name="description" content="Free D-View lectures in sex education and self development.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- Site header and primary navigation. -->
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="D-View home">
+        <span class="brand-mark">D</span>
+        <span>D-View</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a aria-current="page" href="courses.html">Lectures</a>
+        <a href="blog.html">Blog</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page hero explains the lecture library focus. -->
+      <section class="page-hero">
+        <p class="eyebrow">Lecture Library</p>
+        <h1>Sex Education and Self Development</h1>
+        <p>
+          D-View currently offers only these two lecture areas so the platform
+          stays focused, useful, and easy to grow.
+        </p>
+      </section>
+
+      <!-- Learning path section describes how to study lectures. -->
+      <section class="section lecture-focus">
+        <div class="section-heading">
+          <p class="eyebrow">Learning path</p>
+          <h2>Focused, practical, and easy to follow</h2>
+        </div>
+        <div class="steps">
+          <article>
+            <span>1</span>
+            <h3>Start with understanding</h3>
+            <p>Each lecture begins with clear explanations and simple real-life examples.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Study the key points</h3>
+            <p>Use the section outlines to review the most important ideas quickly.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Reflect and respond</h3>
+            <p>Send feedback so D-View can make the lectures clearer and more useful.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Lecture browser renders available lectures from JavaScript. -->
+      <section class="section">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Browse</p>
+            <h2>Available lectures</h2>
+          </div>
+          <div class="filters" aria-label="Lecture filters">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="sex-education">Sex Education</button>
+            <button class="filter" type="button" data-filter="self-development">Self Development</button>
+          </div>
+        </div>
+        <div class="course-grid" id="courseGrid"></div>
+      </section>
+
+      <!-- Lecture details section explains what each lecture includes. -->
+      <section class="section content-band">
+        <div class="section-heading">
+          <p class="eyebrow">What each lecture includes</p>
+          <h2>Built for easy revision</h2>
+        </div>
+        <div class="info-grid">
+          <article>
+            <h3>Topic overview</h3>
+            <p>Each lecture begins with a plain-language introduction to the topic and why it matters.</p>
+          </article>
+          <article>
+            <h3>Key learning points</h3>
+            <p>Learners can quickly review the main ideas before or after opening uploaded materials.</p>
+          </article>
+          <article>
+            <h3>Updated resources</h3>
+            <p>Admins can add links to notes, PDFs, audio, and video resources as the platform grows.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Study summary tool turns pasted notes into short summaries. -->
+      <section class="section ai-panel" aria-label="Study summary tool">
+        <div>
+          <p class="eyebrow">Study support</p>
+          <h2>Turn notes into a quick summary</h2>
+          <p>
+            Paste lesson notes or a transcript and get a short study brief.
+            This works in the browser and can later connect to an AI backend.
+          </p>
+        </div>
+        <form class="summary-tool" id="summaryForm">
+          <label for="summaryInput">Lecture text</label>
+          <textarea id="summaryInput" rows="6" placeholder="Paste lecture notes or a transcript..."></textarea>
+          <button class="button primary" type="submit">Generate Summary</button>
+          <output id="summaryOutput" aria-live="polite"></output>
+        </form>
+      </section>
+    </main>
+
+    <!-- Simple footer with rights and platform credit. -->
+    <footer class="site-footer">
+      <span>(c) 2026 All rights reserved</span>
+      <span>Powered By NSE-TECH</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

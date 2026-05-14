@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Feedback | D-View</title>
+    <meta name="description" content="Send feedback on D-View sex education and self development lectures.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- Site header and primary navigation. -->
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="D-View home">
+        <span class="brand-mark">D</span>
+        <span>D-View</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Lectures</a>
+        <a href="blog.html">Blog</a>
+        <a aria-current="page" href="feedback.html">Feedback</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page hero invites learners to share feedback. -->
+      <section class="page-hero">
+        <p class="eyebrow">Feedback</p>
+        <h1>Help improve D-View</h1>
+        <p>
+          Share what helped, what confused you, and what lecture topic should be improved next.
+        </p>
+      </section>
+
+      <!-- Feedback section collects learner ratings and displays recent responses. -->
+      <section class="section feedback-section">
+        <div class="feedback-layout">
+          <form class="feedback-form" id="feedbackForm">
+            <label for="learnerName">Name</label>
+            <input id="learnerName" name="learnerName" autocomplete="name" required>
+
+            <label for="courseName">Lecture</label>
+            <select id="courseName" name="courseName" required></select>
+
+            <label for="rating">Rating</label>
+            <select id="rating" name="rating" required>
+              <option value="5">5 stars</option>
+              <option value="4">4 stars</option>
+              <option value="3">3 stars</option>
+              <option value="2">2 stars</option>
+              <option value="1">1 star</option>
+            </select>
+
+            <label for="thoughts">Thoughts</label>
+            <textarea id="thoughts" name="thoughts" rows="5" required></textarea>
+
+            <button class="button primary" type="submit">Send Feedback</button>
+          </form>
+
+          <aside class="feedback-feed" aria-label="Recent feedback">
+            <h3>Recent responses</h3>
+            <div id="feedbackFeed"></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Feedback guidance section explains what useful feedback should include. -->
+      <section class="section content-band">
+        <div class="section-heading">
+          <p class="eyebrow">What to share</p>
+          <h2>Your feedback makes D-View better</h2>
+        </div>
+        <div class="info-grid">
+          <article>
+            <h3>Clarity</h3>
+            <p>Tell us which explanation was easy to understand and which part needs simpler wording.</p>
+          </article>
+          <article>
+            <h3>Usefulness</h3>
+            <p>Share whether the material helped you learn something practical for daily life.</p>
+          </article>
+          <article>
+            <h3>Suggestions</h3>
+            <p>Recommend questions, examples, or resources that would make the lecture more helpful.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Simple footer with rights and platform credit. -->
+    <footer class="site-footer">
+      <span>(c) 2026 All rights reserved</span>
+      <span>Powered By NSE-TECH</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

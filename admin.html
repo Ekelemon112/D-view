@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Upload | D-View</title>
+    <meta name="description" content="D-View admin page for updating lecture materials.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- Site header and primary navigation. -->
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="D-View home">
+        <span class="brand-mark">D</span>
+        <span>D-View</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Lectures</a>
+        <a href="blog.html">Blog</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page hero explains the admin upload purpose. -->
+      <section class="page-hero">
+        <p class="eyebrow">Admin</p>
+        <h1>Update lecture materials</h1>
+        <p>
+          Only administrators can add or replace lecture material. Learners can
+          open lectures and view the latest saved material, but they cannot upload.
+        </p>
+      </section>
+
+      <!-- Admin layout contains authenticator access, upload controls, and saved-material preview. -->
+      <section class="section admin-layout">
+        <form class="admin-login" id="adminLogin">
+          <h2>Admin authenticator</h2>
+          <p>
+            Register this device as the admin authenticator, then use the same
+            browser or device to unlock uploads later.
+          </p>
+          <button class="button primary" id="setupAuthenticator" type="button">Set Up Authenticator</button>
+          <button class="button secondary" type="submit">Verify Authenticator</button>
+          <output id="adminLoginOutput" aria-live="polite"></output>
+        </form>
+
+        <form class="admin-panel locked" id="adminPanel" aria-hidden="true">
+          <h2>Upload material</h2>
+          <label for="adminLecture">Lecture</label>
+          <select id="adminLecture" name="adminLecture" required>
+            <option value="sex-education">Sex Education</option>
+            <option value="self-development">Self Development</option>
+          </select>
+
+          <label for="materialTitle">Material title</label>
+          <input id="materialTitle" name="materialTitle" required>
+
+          <label for="materialType">Material type</label>
+          <select id="materialType" name="materialType" required>
+            <option value="Video">Video</option>
+            <option value="PDF">PDF</option>
+            <option value="Audio">Audio</option>
+            <option value="Notes">Notes</option>
+          </select>
+
+          <label for="materialUrl">Material link</label>
+          <input id="materialUrl" name="materialUrl" type="url" placeholder="https://..." required>
+
+          <label for="materialDescription">Description</label>
+          <textarea id="materialDescription" name="materialDescription" rows="5" required></textarea>
+
+          <button class="button primary" type="submit">Save Material</button>
+          <output id="adminOutput" aria-live="polite"></output>
+        </form>
+
+        <aside class="admin-preview">
+          <h2>Saved materials</h2>
+          <div id="adminMaterialPreview"></div>
+        </aside>
+      </section>
+
+      <!-- Admin notes remind maintainers how to upload useful materials. -->
+      <section class="section content-band">
+        <div class="section-heading">
+          <p class="eyebrow">Admin notes</p>
+          <h2>Keep uploaded materials helpful</h2>
+        </div>
+        <div class="info-grid">
+          <article>
+            <h3>Use clear titles</h3>
+            <p>Material titles should tell learners exactly what they are opening.</p>
+          </article>
+          <article>
+            <h3>Check every link</h3>
+            <p>Confirm each video, PDF, audio, or notes link opens correctly before sharing it.</p>
+          </article>
+          <article>
+            <h3>Stay in scope</h3>
+            <p>Only upload materials related to Sex Education or Self Development.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Simple footer with rights and platform credit. -->
+    <footer class="site-footer">
+      <span>(c) 2026 All rights reserved</span>
+      <span>Powered By NSE-TECH</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
